@@ -1,4 +1,7 @@
-# MEMZ
+# MEMZ Edit
+
+An edit of MEMZ. (The rest of the description goes to Leurak.)
+
 A trojan made for Danooct1's User Made Malware Series.
 
 I am not responsible for any damage made using this trojan.
